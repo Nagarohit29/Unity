@@ -1,0 +1,53 @@
+# Unity generated files
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+/[Ll]ogs/
+UserSettings/
+.vs/
+.vsconfig
+*.pidb
+*.suo
+*.user
+*.userprefs
+*.unityproj
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# Crashlytics / Fabric
+crashlytics/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Visual Studio cache/options
+/.vscode/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+
+# Rider
+.idea/
+*.sln.iml
+
+# JetBrains Rider cache
+.idea/
+
+# Packaged libraries
+Packages/packages-lock.json
+
+# Uncomment if using Visual Studio Code workspace settings
+# .vscode/
